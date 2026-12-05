@@ -121,14 +121,18 @@ MIT License. See `LICENSE` for details.
 | **WBC (10^9/L)** | Mean (SD) \| Median (IQR) | 10.2 (4.8) \| 9.2 (6.8–12.5) | 10.1 (4.7) \| 9.1 (6.8–12.3) | 10.2 (4.7) \| 9.2 (6.8–12.5) | 10.2 (4.9) \| 9.2 (6.8–12.6) | 10.2 (4.8) \| 9.2 (6.8–12.5) | 10.2 (4.9) \| 9.1 (6.7–12.6) | 10.1 (4.8) \| 9.2 (6.7–12.4) |
 | **Total cost (USD)** | Mean (SD) \| Median (IQR) | 16543.9 (15972.2) \| 11766.2 (6634.0–20589.6) | 15990.5 (15167.5) \| 11377.1 (6554.4–19958.4) | 16129.8 (15729.5) \| 11290.0 (6436.0–20103.8) | 16815.0 (16198.4) \| 12042.9 (6735.4–21030.5) | 16911.8 (16238.1) \| 12087.0 (6839.1–21088.5) | 17012.6 (16182.3) \| 11924.9 (6842.6–21172.0) | 17455.2 (17384.6) \| 12625.8 (6816.9–20806.7) |
 
-
+![Figure 1](Figure_1_WHO_ICD10_Diagnoses.png)
 <img width="1653" height="1009" alt="image" src="https://github.com/user-attachments/assets/69a6c316-3a6d-4133-b92c-662ca89bbc89" />
 
+![Figure 2](Figure_2_WHO_ICD10_Groups.png)
 <img width="9600" height="9360" alt="Figure_1_WHO_ICD10_Diagnoses" src="https://github.com/user-attachments/assets/f5b31c0a-ae96-4c19-a9a1-8e351c767eba" />
 
+![Figure 3](Figure_3_WHO_ICD10_Chapters.png)
 <img width="9600" height="9360" alt="Figure_2_WHO_ICD10_Groups" src="https://github.com/user-attachments/assets/ede14b17-b2d8-4d8e-b544-cd49b0e6e1bb" />
 
+![Figure 4](Figure_4_Departments.png)
 <img width="9600" height="9360" alt="Figure_3_WHO_ICD10_Chapters" src="https://github.com/user-attachments/assets/d7a5b34e-1df0-4b63-b114-1851036e399b" />
 
+![Figure 5](Figure_5_Leading_Mortality_Diagnoses.png)
 <img width="9600" height="9360" alt="Figure_4_Departments" src="https://github.com/user-attachments/assets/46e8fa75-0810-446f-b700-7505e29956aa" />
 
